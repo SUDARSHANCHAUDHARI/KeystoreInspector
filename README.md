@@ -11,6 +11,13 @@
 
 Reads SHA-1 / SHA-256 / MD5 fingerprints (and validity) from a Java keystore via keytool — the values you paste into Firebase / Google Sign-In / Play App Signing. Stdlib only. The keystore password is never passed on the command line (that would be visible to `ps`). It is read from the KEYSTORE_PASSWORD environment variable, or prompted securely, and piped to keytool over stdin. The debug keystore uses its well-known public password automatically.
 
+## Screenshot
+
+<!-- Add a screenshot at docs/screenshot.png, then uncomment:
+<p align="center"><img src="docs/screenshot.png" alt="KeystoreInspector screenshot" width="640"></p>
+-->
+_Screenshot coming soon._
+
 ## Installation
 
 Clone the private repository, then run the documented commands from its root. Install any dependencies listed under Requirements.
