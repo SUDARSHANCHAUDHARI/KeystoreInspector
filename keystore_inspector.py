@@ -25,7 +25,7 @@ from pathlib import Path
 
 W, B, DIM, G, Y, R = "\033[0m", "\033[1m", "\033[90m", "\033[32m", "\033[33m", "\033[31m"
 ABOUT = ("\n  KeystoreInspector v1.0\n  Author:  Sudarshan Chaudhari\n  Company: SudarshanTechLabs\n"
-         "  © 2026 SudarshanTechLabs. All rights reserved.\n  sunny.sudarshan@gmail.com\n")
+         "  © 2026 SudarshanTechLabs. MIT License.\n  sunny.sudarshan@gmail.com\n")
 DEBUG_PW = "android"  # Google's documented public password for the debug keystore
 CTRL = re.compile(r'[\x00-\x1f\x7f-\x9f]')
 
